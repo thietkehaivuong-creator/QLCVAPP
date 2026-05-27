@@ -1,0 +1,4 @@
+Build notes:
+1) Open QLCVApp.sln in Visual Studio 2022
+2) Set QLCVApp as startup project, build Release
+3) App.config -> set your DB connection and RootLabelPath

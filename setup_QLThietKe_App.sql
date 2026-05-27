@@ -1,0 +1,1 @@
+-- placeholder for setup_QLThietKe_App.sql (use your existing script)
